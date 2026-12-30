@@ -1,0 +1,106 @@
+AETHERIUM - GIẤY PHÉP DÙNG THỬ VÀ ĐÁNH GIÁ CÁ NHÂN
+Bản quyền (c) 2026 Infinityvien (https://github.com/Infinityvien). Bảo lưu mọi quyền.
+
+(English version below. If the two versions differ, the Vietnamese version prevails.)
+
+Phần mềm này KHÔNG phải mã nguồn mở. Mã nguồn không được công bố.
+Bằng việc tải về hoặc chạy phần mềm, bạn đồng ý với các điều khoản sau.
+
+1. ĐỊNH NGHĨA
+   "Phần mềm" là trò chơi Aetherium ở dạng đã biên dịch, gồm mọi file đi kèm, trừ
+   "Nội dung bên thứ ba" nêu ở điều 5. "Tác giả" là người giữ bản quyền ghi ở trên.
+
+2. BẠN ĐƯỢC PHÉP
+   a) Tải, cài đặt và chạy Phần mềm trên máy của bạn để thử nghiệm và đánh giá
+      cá nhân, phi thương mại.
+   b) Chụp ảnh, quay video khi chơi và chia sẻ với mục đích phi thương mại, kèm tên
+      trò chơi và tên Tác giả.
+
+3. NẾU KHÔNG CÓ SỰ ĐỒNG Ý TRƯỚC BẰNG VĂN BẢN CỦA TÁC GIẢ, BẠN KHÔNG ĐƯỢC
+   a) Phân phối lại, đăng lại, cho thuê, bán hoặc cấp phép lại Phần mềm, toàn bộ hay
+      một phần. Bạn có thể chia sẻ đường dẫn tới trang phát hành chính thức.
+   b) Chỉnh sửa Phần mềm hoặc tạo sản phẩm phái sinh từ Phần mềm.
+   c) Sử dụng Phần mềm cho mục đích thương mại dưới mọi hình thức.
+   d) Dịch ngược, tháo rời hoặc tìm cách lấy mã nguồn của Phần mềm.
+   e) Trích xuất hoặc dùng lại mô hình, hình ảnh, shader, âm thanh, cảnh hay dữ liệu
+      khác của Phần mềm (rip assets).
+   f) Dùng Phần mềm hoặc nội dung trích từ Phần mềm để huấn luyện mô hình AI.
+   g) Xóa hoặc sửa thông tin bản quyền, giấy phép và ghi công.
+
+4. NGOẠI LỆ THEO LUẬT
+   Điều 3 không áp dụng ở phần mà pháp luật bắt buộc cho phép bạn thực hiện và không
+   cho phép hạn chế bằng thỏa thuận. Giấy phép này cũng không hạn chế các quyền mà
+   Điều khoản dịch vụ của GitHub dành cho người dùng GitHub đối với nội dung kho công khai.
+
+5. NỘI DUNG BÊN THỨ BA
+   Phần mềm có chứa nội dung của người khác, liệt kê trong THIRD_PARTY_NOTICES.md.
+   Các nội dung đó theo giấy phép riêng của chúng. Giấy phép này không thêm hạn chế
+   nào lên chúng và không thu hẹp các quyền mà giấy phép riêng đó trao cho bạn.
+
+6. CHẤM DỨT
+   Quyền của bạn tự động chấm dứt nếu bạn vi phạm giấy phép này. Khi đó bạn phải
+   ngừng sử dụng và xóa mọi bản sao của Phần mềm.
+
+7. KHÔNG BẢO HÀNH
+   Phần mềm được cung cấp "nguyên trạng", không có bảo hành dưới bất kỳ hình thức nào.
+   Trong phạm vi pháp luật cho phép, Tác giả không chịu trách nhiệm về thiệt hại phát
+   sinh từ việc sử dụng hoặc không thể sử dụng Phần mềm.
+
+8. XIN PHÉP
+   Mọi quyền không được nêu rõ ở đây đều được bảo lưu. Để xin phép, hãy mở một mục
+   trong thẻ Issues của kho GitHub chính thức.
+
+
+================================================================================
+
+AETHERIUM - PERSONAL EVALUATION LICENSE
+Copyright (c) 2026 Infinityvien (https://github.com/Infinityvien). All rights reserved.
+
+This Software is NOT open source. Its source code is not published.
+By downloading or running the Software, you agree to these terms.
+
+1. DEFINITIONS
+   "Software" means the game Aetherium in compiled form, with all accompanying files,
+   except the "Third-Party Content" described in section 5. "Author" means the
+   copyright holder named above.
+
+2. YOU MAY
+   a) Download, install and run the Software on your own devices for personal,
+      non-commercial testing and evaluation.
+   b) Take screenshots and record gameplay videos, and share them for non-commercial
+      purposes with the name of the game and of the Author.
+
+3. WITHOUT THE AUTHOR'S PRIOR WRITTEN CONSENT, YOU MAY NOT
+   a) Redistribute, re-upload, rent, sell or sublicense the Software, in whole or in
+      part. You may share links to the official release page.
+   b) Modify the Software or create derivative works of it.
+   c) Use the Software for any commercial purpose, in any form.
+   d) Reverse engineer, decompile, disassemble or attempt to obtain the source code of
+      the Software.
+   e) Extract or reuse models, textures, shaders, audio, scenes or other data of the
+      Software (asset ripping).
+   f) Use the Software, or content extracted from it, to train AI models.
+   g) Remove or alter copyright, license or attribution notices.
+
+4. LEGAL EXCEPTIONS
+   Section 3 does not apply to the extent that mandatory law permits the act and does
+   not allow it to be restricted by agreement. This license does not limit the rights
+   that the GitHub Terms of Service grant to GitHub users in public repository content.
+
+5. THIRD-PARTY CONTENT
+   The Software contains content made by others, listed in THIRD_PARTY_NOTICES.md. That
+   content is governed by its own licenses. This license places no additional
+   restrictions on it and does not reduce the rights those licenses give you.
+
+6. TERMINATION
+   Your rights end automatically if you breach this license. You must then stop using
+   the Software and delete all copies.
+
+7. NO WARRANTY
+   The Software is provided "as is", without warranty of any kind. To the extent
+   permitted by law, the Author is not liable for any damage arising from the use of, or
+   inability to use, the Software.
+
+8. PERMISSIONS
+   All rights not expressly granted are reserved. To request permission, open an issue in
+   the official GitHub repository.
